@@ -1,0 +1,37 @@
+# Backend
+backend/.env
+backend/.env.local
+backend/.venv
+backend/venv
+backend/__pycache__
+backend/dist
+backend/build
+
+# Frontend
+frontend/.env
+frontend/.env.local
+frontend/node_modules
+frontend/dist
+frontend/build
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+*.pid
+.cache
